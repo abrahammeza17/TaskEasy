@@ -1,0 +1,31 @@
+
+### Comprobar que la API funciona
+GET http://localhost:5001/
+
+### Obtener todas las tareas
+GET http://localhost:5001/api/tasks
+
+### Crear una tarea
+POST http://localhost:5001/api/tasks
+Content-Type: application/json
+
+{
+  "title": "Probar la API",
+  "description": "Primera prueba desde el archivo HTTP",
+  "priority": "Alta"
+}
+
+### Editar una tarea
+### Sustituye ID_DE_LA_TAREA por el _id devuelto al crearla
+PUT http://localhost:5001/api/tasks/6b2825798d3a8f071b5b949b
+Content-Type: application/json
+
+{
+  "title": "Tarea editada desde la API",
+  "description": "Comprobando la actualización",
+  "priority": "Media"
+}
+
+### Eliminar una tarea
+### Sustituye ID_DE_LA_TAREA por el mismo ID
+DELETE http://localhost:5001/api/tasks/6b2825798d3a8f071b5b949b
