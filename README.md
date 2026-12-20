@@ -147,3 +147,18 @@ La inteligencia artificial ha servido como herramienta de apoyo para aprender, o
 ## 9. Autoría
 
 Proyecto académico desarrollado como parte de una PEC.
+
+## Aplicación desplegada
+
+TaskEasy está disponible online:
+
+- **Frontend:** [Pega aquí tu enlace público de Vercel]
+- **Backend API:** https://taskeasy-1.onrender.com
+
+La aplicación permite crear, consultar, editar y eliminar tareas. Los datos se almacenan en MongoDB Atlas.
+
+### Despliegue
+
+- Frontend desplegado en Vercel.
+- Backend desplegado en Render.
+- Base de datos alojada en MongoDB Atlas.

@@ -46,7 +46,7 @@
 
 ## 6. Pendiente
 
-- [ ] Completar el README.md.
-- [ ] Preparar la colección Postman.
-- [ ] Revisar el repositorio y subir los cambios a GitHub.
-- [ ] Desplegar frontend y backend.
+- [x ] Completar el README.md.
+- [x ] Preparar la colección Postman.
+- [x ] Revisar el repositorio y subir los cambios a GitHub.
+- [x ] Desplegar frontend y backend.
